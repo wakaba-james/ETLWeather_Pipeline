@@ -76,8 +76,8 @@ with DAG(
                 """)
 
                 cursor.execute("""
-                    INSERT INTO weather_data (
-                        latitude,
+                    UPSERT INTO weather_data (
+                       latitude,
                         longitude,
                         temperature,
                         windspeed,
